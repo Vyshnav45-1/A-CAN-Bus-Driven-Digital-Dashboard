@@ -1,0 +1,419 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F4580 ]
+[d frameptr 4065 ]
+"19 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\ecu2_sensor.c
+[e E10606 . `uc
+e_ind_off 0
+e_ind_left 1
+e_ind_right 2
+]
+"55 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\main.c
+[e E10606 . `uc
+e_ind_off 0
+e_ind_left 1
+e_ind_right 2
+]
+"22 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\can.c
+[e E10612 _CanOpMode `uc
+e_can_op_mode_normal 0
+e_can_op_mode_loop 64
+e_can_op_mode_config 128
+]
+"4 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\adc.c
+[v _init_adc init_adc `(v  1 e 1 0 ]
+"43
+[v _read_adc read_adc `(us  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\__lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aldiv.c
+[v ___aldiv __aldiv `(l  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\almod.c
+[v ___almod __almod `(l  1 e 4 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aodiv.c
+[v ___aodiv __aodiv `(o  1 e 8 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\aomod.c
+[v ___aomod __aomod `(o  1 e 8 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\atdiv.c
+[v ___atdiv __atdiv `(m  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\atmod.c
+[v ___atmod __atmod `(m  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"62 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"43 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+"86 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\llmod.c
+[v ___llmod __llmod `(ul  1 e 4 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lodiv.c
+[v ___lodiv __lodiv `(uo  1 e 8 0 ]
+"9 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lomod.c
+[v ___lomod __lomod `(uo  1 e 8 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ltdiv.c
+[v ___ltdiv __ltdiv `(um  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\ltmod.c
+[v ___ltmod __ltmod `(um  1 e 3 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul16.c
+[v ___wmul __wmul `(ui  1 e 2 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul24.c
+[v ___tmul __tmul `(um  1 e 3 0 ]
+"15 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+"15 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\can.c
+[v _init_can init_can `(v  1 e 1 0 ]
+"49
+[v _get_msg_id_std get_msg_id_std `(us  1 s 2 get_msg_id_std ]
+"56
+[v _set_msg_id_std set_msg_id_std `(v  1 s 1 set_msg_id_std ]
+"63
+[v _can_transmit can_transmit `(v  1 e 1 0 ]
+"4 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\digital_keypad.c
+[v _init_digital_keypad init_digital_keypad `(v  1 e 1 0 ]
+"9
+[v _read_digital_keypad read_digital_keypad `(uc  1 e 1 0 ]
+"8 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\ecu2_sensor.c
+[v _get_rpm get_rpm `(us  1 e 2 0 ]
+"19
+[v _process_indicator process_indicator `(E10606  1 e 1 0 ]
+"26 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\main.c
+[v _main main `(v  1 e 1 0 ]
+"4420 C:/Program Files/Microchip/MPLABX/v6.25/packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\pic\include\proc/pic18f4580.h
+[v _RXFCON0 RXFCON0 `VEuc  1 e 1 @3540 ]
+"20961
+[v _TXB0SIDH TXB0SIDH `VEuc  1 e 1 @3905 ]
+"21073
+[v _TXB0SIDL TXB0SIDL `VEuc  1 e 1 @3906 ]
+"21165
+[v _TXB0EIDH TXB0EIDH `VEuc  1 e 1 @3907 ]
+"21277
+[v _TXB0EIDL TXB0EIDL `VEuc  1 e 1 @3908 ]
+"21389
+[v _TXB0DLC TXB0DLC `VEuc  1 e 1 @3909 ]
+"21467
+[v _TXB0D0 TXB0D0 `VEuc  1 e 1 @3910 ]
+"23526
+[v _RXB0CON RXB0CON `VEuc  1 e 1 @3936 ]
+[s S198 . 1 `uc 1 FILHIT0 1 0 :1:0 
+`uc 1 JTOFF_FILHIT1 1 0 :1:1 
+`uc 1 RXB0DBEN_FILHIT2 1 0 :1:2 
+`uc 1 RXRTRRO_FILHIT3 1 0 :1:3 
+`uc 1 FILHIT4 1 0 :1:4 
+`uc 1 RXM0_RTRRO 1 0 :1:5 
+`uc 1 RXM1 1 0 :1:6 
+`uc 1 RXFUL 1 0 :1:7 
+]
+"23579
+[s S207 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 JTOFF 1 0 :1:1 
+`uc 1 RXB0DBEN 1 0 :1:2 
+`uc 1 RXRTRRO 1 0 :1:3 
+`uc 1 . 1 0 :1:4 
+`uc 1 RXM0 1 0 :1:5 
+]
+[s S214 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 FILHIT1 1 0 :1:1 
+`uc 1 FILHIT2 1 0 :1:2 
+`uc 1 FILHIT3 1 0 :1:3 
+`uc 1 . 1 0 :1:4 
+`uc 1 RTRRO 1 0 :1:5 
+]
+[s S221 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 RXBODBEN 1 0 :1:2 
+]
+[s S224 . 1 `uc 1 RXB0FILHIT0 1 0 :1:0 
+`uc 1 RXB0FILHIT1 1 0 :1:1 
+`uc 1 RXB0FILHIT2 1 0 :1:2 
+`uc 1 RXB0FILHIT3 1 0 :1:3 
+`uc 1 RXB0FILHIT4 1 0 :1:4 
+`uc 1 RXB0M0 1 0 :1:5 
+`uc 1 RXB0M1 1 0 :1:6 
+`uc 1 RXB0FUL 1 0 :1:7 
+]
+[s S233 . 1 `uc 1 . 1 0 :3:0 
+`uc 1 RXB0RTRR0 1 0 :1:3 
+`uc 1 . 1 0 :1:4 
+`uc 1 RXB0RTRRO 1 0 :1:5 
+]
+[u S238 . 1 `S198 1 . 1 0 `S207 1 . 1 0 `S214 1 . 1 0 `S221 1 . 1 0 `S224 1 . 1 0 `S233 1 . 1 0 ]
+[v _RXB0CONbits RXB0CONbits `VES238  1 e 1 @3936 ]
+"23719
+[v _RXB0SIDH RXB0SIDH `VEuc  1 e 1 @3937 ]
+"23831
+[v _RXB0SIDL RXB0SIDL `VEuc  1 e 1 @3938 ]
+"24157
+[v _RXB0DLC RXB0DLC `VEuc  1 e 1 @3941 ]
+"24272
+[v _RXB0D0 RXB0D0 `VEuc  1 e 1 @3942 ]
+"24768
+[v _CANSTAT CANSTAT `VEuc  1 e 1 @3950 ]
+"24877
+[v _CANCON CANCON `VEuc  1 e 1 @3951 ]
+"24981
+[v _BRGCON1 BRGCON1 `VEuc  1 e 1 @3952 ]
+"25043
+[v _BRGCON2 BRGCON2 `VEuc  1 e 1 @3953 ]
+"25114
+[v _BRGCON3 BRGCON3 `VEuc  1 e 1 @3954 ]
+"25432
+[v _ECANCON ECANCON `VEuc  1 e 1 @3959 ]
+[s S67 . 1 `uc 1 RB0 1 0 :1:0 
+`uc 1 RB1 1 0 :1:1 
+`uc 1 RB2 1 0 :1:2 
+`uc 1 RB3 1 0 :1:3 
+`uc 1 RB4 1 0 :1:4 
+`uc 1 RB5 1 0 :1:5 
+`uc 1 RB6 1 0 :1:6 
+`uc 1 RB7 1 0 :1:7 
+]
+"25756
+[s S76 . 1 `uc 1 INT0 1 0 :1:0 
+`uc 1 INT1 1 0 :1:1 
+`uc 1 INT2 1 0 :1:2 
+`uc 1 CANRX 1 0 :1:3 
+`uc 1 KBI0 1 0 :1:4 
+`uc 1 KBI1 1 0 :1:5 
+`uc 1 KBI2 1 0 :1:6 
+`uc 1 KBI3 1 0 :1:7 
+]
+[s S85 . 1 `uc 1 AN10 1 0 :1:0 
+`uc 1 AN8 1 0 :1:1 
+`uc 1 CANTX 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 AN9 1 0 :1:4 
+`uc 1 PGM 1 0 :1:5 
+`uc 1 PGC 1 0 :1:6 
+`uc 1 PGD 1 0 :1:7 
+]
+[s S94 . 1 `uc 1 FLT0 1 0 :1:0 
+]
+[s S96 . 1 `uc 1 . 1 0 :3:0 
+`uc 1 CCP2_PA2 1 0 :1:3 
+]
+[u S99 . 1 `S67 1 . 1 0 `S76 1 . 1 0 `S85 1 . 1 0 `S94 1 . 1 0 `S96 1 . 1 0 ]
+[v _PORTBbits PORTBbits `VES99  1 e 1 @3969 ]
+"25886
+[v _PORTC PORTC `VEuc  1 e 1 @3970 ]
+"27279
+[v _TRISC TRISC `VEuc  1 e 1 @3988 ]
+"30271
+[v _ADCON0 ADCON0 `VEuc  1 e 1 @4034 ]
+"30397
+[v _ADRESL ADRESL `VEuc  1 e 1 @4035 ]
+"30404
+[v _ADRESH ADRESH `VEuc  1 e 1 @4036 ]
+"32668
+[v _ACQT0 ACQT0 `VEb  1 e 0 @32259 ]
+"32671
+[v _ACQT1 ACQT1 `VEb  1 e 0 @32260 ]
+"32674
+[v _ACQT2 ACQT2 `VEb  1 e 0 @32261 ]
+"32677
+[v _ADCS0 ADCS0 `VEb  1 e 0 @32256 ]
+"32680
+[v _ADCS1 ADCS1 `VEb  1 e 0 @32257 ]
+"32683
+[v _ADCS2 ADCS2 `VEb  1 e 0 @32258 ]
+"32692
+[v _ADFM ADFM `VEb  1 e 0 @32263 ]
+"32704
+[v _ADON ADON `VEb  1 e 0 @32272 ]
+"35677
+[v _GO GO `VEb  1 e 0 @32273 ]
+"35680
+[v _GODONE GODONE `VEb  1 e 0 @32273 ]
+"36838
+[v _RXB0FUL RXB0FUL `VEb  1 e 0 @31495 ]
+"36844
+[v _RXB0IF RXB0IF `VEb  1 e 0 @32032 ]
+"39358
+[v _TRISB2 TRISB2 `VEb  1 e 0 @31898 ]
+"39361
+[v _TRISB3 TRISB3 `VEb  1 e 0 @31899 ]
+"39778
+[v _TXB0REQ TXB0REQ `VEb  1 e 0 @31235 ]
+"40528
+[v _VCFG0 VCFG0 `VEb  1 e 0 @32268 ]
+"40534
+[v _VCFG1 VCFG1 `VEb  1 e 0 @32269 ]
+"21 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\main.c
+[v _ssd ssd `[5]uc  1 e 5 0 ]
+"26
+[v _main main `(v  1 e 1 0 ]
+{
+"38
+[v main@RPM RPM `us  1 a 2 60 ]
+"39
+[v main@key key `uc  1 a 1 59 ]
+"101
+} 0
+"19 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\ecu2_sensor.c
+[v _process_indicator process_indicator `(E10606  1 e 1 0 ]
+{
+"22
+[v process_indicator@key key `i  1 a 2 2 ]
+"30
+} 0
+"9 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\digital_keypad.c
+[v _read_digital_keypad read_digital_keypad `(uc  1 e 1 0 ]
+{
+[v read_digital_keypad@detection_type detection_type `uc  1 p 1 wreg ]
+[v read_digital_keypad@detection_type detection_type `uc  1 p 1 wreg ]
+"11
+[v read_digital_keypad@once once `uc  1 s 1 once ]
+"13
+[v read_digital_keypad@detection_type detection_type `uc  1 p 1 0 ]
+"32
+} 1
+"4
+[v _init_digital_keypad init_digital_keypad `(v  1 e 1 0 ]
+{
+"7
+} 0
+"15 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\can.c
+[v _init_can init_can `(v  1 e 1 0 ]
+{
+"47
+} 0
+"4 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\adc.c
+[v _init_adc init_adc `(v  1 e 1 0 ]
+{
+"41
+} 0
+"8 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\ecu2_sensor.c
+[v _get_rpm get_rpm `(us  1 e 2 0 ]
+{
+"12
+} 0
+"43 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\adc.c
+[v _read_adc read_adc `(us  1 e 2 0 ]
+{
+[v read_adc@channel channel `uc  1 p 1 wreg ]
+"45
+[v read_adc@reg_val reg_val `us  1 a 2 4 ]
+"43
+[v read_adc@channel channel `uc  1 p 1 wreg ]
+"48
+[v read_adc@channel channel `uc  1 p 1 6 ]
+"56
+} 1
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+{
+[v ___xxtofl@sign sign `uc  1 p 1 wreg ]
+"13
+[v ___xxtofl@arg arg `ul  1 a 4 17 ]
+"12
+[v ___xxtofl@exp exp `uc  1 a 1 16 ]
+"10
+[v ___xxtofl@sign sign `uc  1 p 1 wreg ]
+[v ___xxtofl@val val `l  1 p 4 7 ]
+"15
+[v ___xxtofl@sign sign `uc  1 p 1 15 ]
+"44
+} 1
+"43 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+{
+"45
+[v ___fltol@exp1 exp1 `uc  1 a 1 55 ]
+[v ___fltol@sign1 sign1 `uc  1 a 1 54 ]
+"43
+[v ___fltol@f1 f1 `d  1 p 4 46 ]
+"70
+} 0
+"8 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+{
+[s S784 . 4 `uc 1 a 1 0 `uc 1 b 1 1 `uc 1 c 1 2 `uc 1 d 1 3 ]
+"13
+[s S789 . 4 `s 1 wordA 2 0 `s 1 wordB 2 2 ]
+[u S792 . 4 `l 1 i 4 0 `d 1 f 4 0 `S784 1 fAsBytes 4 0 `S789 1 fAsWords 4 0 ]
+[v ___flmul@prod prod `S792  1 a 4 40 ]
+"12
+[v ___flmul@grs grs `ul  1 a 4 34 ]
+[s S860 . 2 `uc 1 a 1 0 `uc 1 b 1 1 ]
+"14
+[u S863 . 2 `s 1 i 2 0 `us 1 n 2 0 `S860 1 nAsBytes 2 0 ]
+[v ___flmul@temp temp `S863  1 a 2 44 ]
+"10
+[v ___flmul@bexp bexp `uc  1 a 1 39 ]
+"11
+[v ___flmul@aexp aexp `uc  1 a 1 38 ]
+"9
+[v ___flmul@sign sign `uc  1 a 1 33 ]
+"8
+[v ___flmul@b b `d  1 p 4 21 ]
+[v ___flmul@a a `d  1 p 4 25 ]
+"205
+} 0
+"63 C:\Users\vyshn\Desktop\ECU2.X\ECU2.X\can.c
+[v _can_transmit can_transmit `(v  1 e 1 0 ]
+{
+"78
+[v can_transmit@i i `i  1 a 2 13 ]
+"64
+[v can_transmit@ptr ptr `*.39uc  1 a 2 11 ]
+"63
+[v can_transmit@msg_id msg_id `us  1 p 2 4 ]
+[v can_transmit@data data `*.30Cuc  1 p 1 6 ]
+[v can_transmit@len len `uc  1 p 1 7 ]
+"82
+} 0
+"56
+[v _set_msg_id_std set_msg_id_std `(v  1 s 1 set_msg_id_std ]
+{
+[v set_msg_id_std@id id `ui  1 p 2 0 ]
+"59
+} 0
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+{
+"10
+[v ___lwmod@counter counter `uc  1 a 1 11 ]
+"7
+[v ___lwmod@dividend dividend `ui  1 p 2 7 ]
+[v ___lwmod@divisor divisor `ui  1 p 2 9 ]
+"25
+} 0
+"7 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+{
+"10
+[v ___lwdiv@quotient quotient `ui  1 a 2 4 ]
+"11
+[v ___lwdiv@counter counter `uc  1 a 1 6 ]
+"7
+[v ___lwdiv@dividend dividend `ui  1 p 2 0 ]
+[v ___lwdiv@divisor divisor `ui  1 p 2 2 ]
+"30
+} 0
